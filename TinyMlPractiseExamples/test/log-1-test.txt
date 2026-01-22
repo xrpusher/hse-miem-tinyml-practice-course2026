@@ -1,0 +1,877 @@
+--- forcing RTS inactive
+--- Terminal on COM5 | 115200 8-N-1
+--- Available filters and text transformations: colorize, debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+!��:0�LB�=]�RO�%UM␕Qe,���i0xL&B␚A%�FA*�e1␅MH_��Q%
+��˥���p��b␂ZA%WP��
+,k�E��:0��b�}��v:���    }�rv'��0,�.��rv'��0,��E�v���0,w}���:��0C�닕�DI� ␚�oc-"�v:�C!�+��0x���A0�bb�n:LL�j
+�녑:0�0�0��bb��i30&j�Y��y���008�e�C�Edge Impulse Inferencing Demo
+Camera initialized
+
+Starting continious inference in 2 seconds...
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.15234
+  unknown: 0.83203
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02734
+  mug: 0.33984
+  unknown: 0.62891
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.08594
+  mug: 0.45703
+  unknown: 0.45703
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05078
+  mug: 0.33203
+  unknown: 0.61719
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.25000
+  unknown: 0.73438
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.41016
+  unknown: 0.55859
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.31250
+  unknown: 0.67188
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.13281
+  unknown: 0.83594
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.25391
+  unknown: 0.74219
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.06641
+  mug: 0.57422
+  unknown: 0.35938
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.06250
+  mug: 0.07422
+  unknown: 0.86328
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.00391
+  unknown: 0.98828
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04688
+  mug: 0.09766
+  unknown: 0.85547
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04297
+  mug: 0.37109
+  unknown: 0.58594
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.27344
+  unknown: 0.69141
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04297
+  mug: 0.27344
+  unknown: 0.68359
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.27344
+  unknown: 0.69141
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.37891
+  unknown: 0.60156
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05859
+  mug: 0.11328
+  unknown: 0.82812
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.41016
+  unknown: 0.55859
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04688
+  mug: 0.19141
+  unknown: 0.76172
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.08984
+  mug: 0.48828
+  unknown: 0.42188
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05859
+  mug: 0.16797
+  unknown: 0.77734
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.27344
+  unknown: 0.68750
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04297
+  mug: 0.37109
+  unknown: 0.58594
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03906
+  mug: 0.40625
+  unknown: 0.55469
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.01953
+  unknown: 0.96094
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.19531
+  unknown: 0.78516
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.07812
+  unknown: 0.91016
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02734
+  mug: 0.15234
+  unknown: 0.82031
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.19531
+  unknown: 0.78125
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.37891
+  unknown: 0.60156
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05859
+  mug: 0.43359
+  unknown: 0.50781
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04297
+  mug: 0.44141
+  unknown: 0.51562
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.41797
+  unknown: 0.56641
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05078
+  mug: 0.16797
+  unknown: 0.78125
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.07031
+  mug: 0.21094
+  unknown: 0.71875
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05469
+  mug: 0.09766
+  unknown: 0.84766
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05859
+  mug: 0.14453
+  unknown: 0.79688
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.53516
+  unknown: 0.46094
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.41016
+  unknown: 0.55469
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.24609
+  unknown: 0.72266
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.37500
+  unknown: 0.59375
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.33984
+  unknown: 0.62891
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03906
+  mug: 0.40625
+  unknown: 0.55469
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.08594
+  mug: 0.45703
+  unknown: 0.45703
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.07422
+  mug: 0.46484
+  unknown: 0.46484
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.34375
+  unknown: 0.63672
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.70703
+  unknown: 0.28125
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04688
+  mug: 0.33594
+  unknown: 0.62109
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04297
+  mug: 0.37109
+  unknown: 0.58594
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.10938
+  mug: 0.08203
+  unknown: 0.80859
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.17188
+  mug: 0.02344
+  unknown: 0.80469
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.33984
+  unknown: 0.62891
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.30859
+  unknown: 0.66406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.21875
+  mug: 0.03906
+  unknown: 0.74219
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.05859
+  unknown: 0.90625
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.14844
+  unknown: 0.81641
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.00391
+  unknown: 0.99219
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05078
+  mug: 0.02734
+  unknown: 0.92188
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.06641
+  mug: 0.02344
+  unknown: 0.91016
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.13672
+  mug: 0.00781
+  unknown: 0.85547
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.42188
+  mug: 0.00781
+  unknown: 0.57422
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.24609
+  unknown: 0.72266
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.04688
+  mug: 0.08594
+  unknown: 0.86719
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.00391
+  unknown: 0.99609
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.00000
+  unknown: 0.99609
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.00000
+  unknown: 0.99609
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.01172
+  unknown: 0.98438
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.00000
+  unknown: 0.99609
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02734
+  mug: 0.07812
+  unknown: 0.89844
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.85938
+  mug: 0.00391
+  unknown: 0.13672
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.01562
+  unknown: 0.98438
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.01953
+  unknown: 0.97656
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.05859
+  unknown: 0.94141
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.01953
+  unknown: 0.98047
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.01172
+  unknown: 0.98828
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.05078
+  unknown: 0.94922
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.04297
+  unknown: 0.95312
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.05078
+  unknown: 0.94922
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.15234
+  unknown: 0.83203
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.08984
+  mug: 0.01562
+  unknown: 0.89844
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.02734
+  unknown: 0.96094
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.07031
+  mug: 0.32812
+  unknown: 0.60547
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.44531
+  unknown: 0.51953
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.14844
+  unknown: 0.81641
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03906
+  mug: 0.21875
+  unknown: 0.74219
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.25391
+  unknown: 0.74609
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.31250
+  mug: 0.10547
+  unknown: 0.57812
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.33984
+  unknown: 0.62891
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.07812
+  unknown: 0.91406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.06641
+  mug: 0.26562
+  unknown: 0.66797
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.09375
+  mug: 0.80078
+  unknown: 0.10938
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.17578
+  unknown: 0.81641
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.05859
+  unknown: 0.92578
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.05859
+  unknown: 0.92969
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.02344
+  unknown: 0.96875
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.38281
+  unknown: 0.60938
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.89062
+  unknown: 0.10156
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.34375
+  unknown: 0.63281
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.33984
+  unknown: 0.62891
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02734
+  mug: 0.37500
+  unknown: 0.59766
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.27734
+  unknown: 0.69922
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.98047
+  unknown: 0.01953
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.99609
+  unknown: 0.00391
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.97266
+  unknown: 0.02344
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.98828
+  unknown: 0.00781
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.99219
+  unknown: 0.00781
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.98047
+  unknown: 0.00781
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.80078
+  unknown: 0.19922
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.77344
+  unknown: 0.22656
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.79688
+  unknown: 0.19922
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.89453
+  unknown: 0.10547
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.57422
+  unknown: 0.42188
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.77344
+  unknown: 0.22656
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.46094
+  unknown: 0.53516
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.78125
+  unknown: 0.19531
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.99609
+  unknown: 0.00391
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.91016
+  unknown: 0.08984
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.64844
+  unknown: 0.35156
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.86328
+  unknown: 0.13672
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.91016
+  unknown: 0.08984
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.98438
+  unknown: 0.01562
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.87891
+  unknown: 0.11719
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.84375
+  unknown: 0.15625
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.64844
+  unknown: 0.35156
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.34375
+  unknown: 0.64062
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.13672
+  unknown: 0.86328
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.71484
+  unknown: 0.28516
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.64844
+  unknown: 0.35156
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.06641
+  unknown: 0.91406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.07812
+  unknown: 0.91406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.30859
+  unknown: 0.66406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.73438
+  unknown: 0.25000
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02734
+  mug: 0.48828
+  unknown: 0.48828
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.56641
+  unknown: 0.41406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03906
+  mug: 0.30469
+  unknown: 0.65625
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.56641
+  unknown: 0.41406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01953
+  mug: 0.06641
+  unknown: 0.91406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.22266
+  unknown: 0.76172
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.60547
+  unknown: 0.38281
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.37891
+  unknown: 0.59766
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.41406
+  unknown: 0.56250
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.45312
+  unknown: 0.53125
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.22266
+  unknown: 0.76562
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.48438
+  unknown: 0.48438
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.34375
+  unknown: 0.64062
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.05078
+  unknown: 0.94141
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.00781
+  unknown: 0.98828
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.00781
+  unknown: 0.96875
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00781
+  mug: 0.00391
+  unknown: 0.98828
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.01172
+  unknown: 0.97656
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01172
+  mug: 0.01562
+  unknown: 0.97266
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.48047
+  unknown: 0.48047
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03516
+  mug: 0.48047
+  unknown: 0.48047
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02734
+  mug: 0.41406
+  unknown: 0.56250
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.08984
+  unknown: 0.90625
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.00391
+  unknown: 0.99609
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00000
+  mug: 0.00781
+  unknown: 0.98828
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.15234
+  unknown: 0.83203
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.01172
+  unknown: 0.95312
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03906
+  mug: 0.33594
+  unknown: 0.62500
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.05859
+  mug: 0.50781
+  unknown: 0.43359
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03906
+  mug: 0.40625
+  unknown: 0.55469
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.10547
+  mug: 0.12109
+  unknown: 0.77344
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.07812
+  mug: 0.14453
+  unknown: 0.78125
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.02344
+  mug: 0.13281
+  unknown: 0.84375
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.14453
+  mug: 0.42578
+  unknown: 0.42578
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.00391
+  mug: 0.85938
+  unknown: 0.13672
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.30859
+  unknown: 0.66406
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.19922
+  mug: 0.12500
+  unknown: 0.67578
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.01562
+  mug: 0.19531
+  unknown: 0.78516
+Predictions (DSP: 17 ms., Classification: 1202 ms., Anomaly: 0 ms.): 
+Predictions:
+  bottle: 0.03125
+  mug: 0.30859
+  unknown: 0.66406
